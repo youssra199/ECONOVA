@@ -1,0 +1,13 @@
+evaluation_period,horizon_months,model,n,accuracy_pct,balanced_accuracy_pct,macro_f1_pct,deficit_precision_pct,deficit_recall_pct,surplus_precision_pct,surplus_recall_pct,confusion_matrix_labels,confusion_matrix
+2021-2024,1,logistic,47,80.85,68.56,70.32,62.5,45.45,84.62,91.67,"['actual_deficit', 'actual_surplus']","[[5, 6], [3, 33]]"
+2021-2024,1,persistence,47,82.98,76.26,76.26,63.64,63.64,88.89,88.89,"['actual_deficit', 'actual_surplus']","[[7, 4], [4, 32]]"
+2021-2024,3,logistic,45,71.11,56.94,56.63,30.0,33.33,82.86,80.56,"['actual_deficit', 'actual_surplus']","[[3, 6], [7, 29]]"
+2021-2024,3,persistence,45,82.22,72.22,72.22,55.56,55.56,88.89,88.89,"['actual_deficit', 'actual_surplus']","[[5, 4], [4, 32]]"
+2021-2024,6,logistic,42,71.43,60.0,57.58,27.27,42.86,87.1,77.14,"['actual_deficit', 'actual_surplus']","[[3, 4], [8, 27]]"
+2021-2024,6,persistence,42,78.57,64.29,63.48,37.5,42.86,88.24,85.71,"['actual_deficit', 'actual_surplus']","[[3, 4], [5, 30]]"
+2025_shadow_h1,1,logistic,12,91.67,50.0,47.83,91.67,100.0,0.0,0.0,"['actual_deficit', 'actual_surplus']","[[11, 0], [1, 0]]"
+2025_shadow_h1,1,persistence,12,83.33,45.45,45.45,90.91,90.91,0.0,0.0,"['actual_deficit', 'actual_surplus']","[[10, 1], [1, 0]]"
+2025_shadow_h3,3,logistic,12,66.67,36.36,40.0,88.89,72.73,0.0,0.0,"['actual_deficit', 'actual_surplus']","[[8, 3], [1, 0]]"
+2025_shadow_h3,3,persistence,12,83.33,45.45,45.45,90.91,90.91,0.0,0.0,"['actual_deficit', 'actual_surplus']","[[10, 1], [1, 0]]"
+2025_shadow_h6,6,logistic,12,33.33,63.64,31.43,100.0,27.27,11.11,100.0,"['actual_deficit', 'actual_surplus']","[[3, 8], [0, 1]]"
+2025_shadow_h6,6,persistence,12,66.67,36.36,40.0,88.89,72.73,0.0,0.0,"['actual_deficit', 'actual_surplus']","[[8, 3], [1, 0]]"
